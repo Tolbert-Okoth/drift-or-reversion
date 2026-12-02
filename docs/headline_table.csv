@@ -1,0 +1,3 @@
+market,trades,strategy IR,buy & hold IR,de-drifted IR,timing: real vs random p95 (%/trade),verdict
+"drift only, no reversion",125,0.56,1.16,-0.09,+0.30 vs +0.50,drift
+drift + planted reversion,109,1.82,2.94,0.57,+1.31 vs +1.04,reversion

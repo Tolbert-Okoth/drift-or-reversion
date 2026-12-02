@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "driftcheck"
+version = "0.1.0"
+description = "Is that dip-buying edge mean reversion, or just drift and exposure? De-drift re-runs, timing placebos, per-signal limit-entry scoring and stacked-signal collapse checks"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0"]
+keywords = ["mean reversion", "backtest", "placebo test", "drift", "quant research", "trading"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

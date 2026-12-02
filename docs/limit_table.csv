@@ -1,0 +1,4 @@
+entry,fill rate,per filled trade (ATR),per signal (ATR)
+market at close,1.0,0.172,0.172
+limit 0.25 ATR below close,0.689,0.241,0.166
+limit 0.5 ATR below close,0.409,0.351,0.144
